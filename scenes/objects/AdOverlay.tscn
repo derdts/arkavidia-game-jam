@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://cx3dq7y4620yc"]
+
+[ext_resource type="Script" uid="uid://ckfgelox3fp53" path="res://scenes/objects/AdOverlay.gd" id="1_ia7ds"]
+
+[node name="AdOverlay" type="CanvasLayer" unique_id=396813155]
+layer = 10
+script = ExtResource("1_ia7ds")
+
+[node name="Root" type="Control" parent="." unique_id=941162542]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Ad1" type="ColorRect" parent="Root" unique_id=1184315068]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 264.0
+offset_bottom = 144.0
+color = Color(1, 1, 0, 1)
+
+[node name="Label" type="Label" parent="Root/Ad1" unique_id=572675341]
+layout_mode = 0
+offset_right = 240.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "Menang hadiah!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ad2" type="ColorRect" parent="Root" unique_id=1915084909]
+layout_mode = 0
+offset_left = 1016.0
+offset_top = 556.0
+offset_right = 1256.0
+offset_bottom = 696.0
+color = Color(1, 0.89411765, 0.9098039, 1)
+
+[node name="Label" type="Label" parent="Root/Ad2" unique_id=1209786410]
+layout_mode = 0
+offset_right = 240.0
+offset_bottom = 140.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "Diskon 90%!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Ad3" type="ColorRect" parent="Root" unique_id=847688270]
+layout_mode = 0
+offset_left = 900.0
+offset_top = 150.0
+offset_right = 1120.0
+offset_bottom = 260.0
+color = Color(0.5647059, 0.93333334, 0.5647059, 1)
+
+[node name="Label" type="Label" parent="Root/Ad3" unique_id=160161030]
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 110.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 20
+text = "Install sekarang!"
+horizontal_alignment = 1
+vertical_alignment = 1

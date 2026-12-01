@@ -4,10 +4,9 @@ extends Node
 signal feature_removed(feature_name: String)
 
 var features := {
-	"jump_dlc": true,   # true = fitur menyebalkan masih aktif
 	"ads": true,
-	"energy": true,
-	"grind": true,
+	"tutorial": true,
+	"lootbox": true,
 }
 
 func is_active(feature_name: String) -> bool:

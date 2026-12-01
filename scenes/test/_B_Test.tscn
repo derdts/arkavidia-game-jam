@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://b5saferchdgno"]
+
+[ext_resource type="Script" uid="uid://bubjojha1fe07" path="res://scenes/test/B_Test.gd" id="1_ki7dw"]
+[ext_resource type="PackedScene" uid="uid://c8ak6tk8bybnn" path="res://scenes/objects/PopupAd.tscn" id="2_i07r1"]
+[ext_resource type="PackedScene" uid="uid://s2ydbxcfwjci" path="res://scenes/objects/TutorialNPC.tscn" id="3_5qqyx"]
+[ext_resource type="PackedScene" uid="uid://cx3dq7y4620yc" path="res://scenes/objects/AdOverlay.tscn" id="4_xsw6i"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ks785"]
+size = Vector2(1280, 80)
+
+[node name="BTest" type="Node2D" unique_id=446913785]
+script = ExtResource("1_ki7dw")
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=858954082]
+position = Vector2(640, 680)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=652281005]
+shape = SubResource("RectangleShape2D_ks785")
+
+[node name="ColorRect" type="ColorRect" parent="Floor" unique_id=1347090638]
+offset_left = -640.0
+offset_top = -40.0
+offset_right = 640.0
+offset_bottom = 40.0
+
+[node name="PopupAd" parent="." unique_id=85633558 instance=ExtResource("2_i07r1")]
+position = Vector2(550, 610)
+
+[node name="TutorialNpc" parent="." unique_id=385364816 instance=ExtResource("3_5qqyx")]
+position = Vector2(250, 300)
+
+[node name="AdOverlay" parent="." unique_id=396813155 instance=ExtResource("4_xsw6i")]
