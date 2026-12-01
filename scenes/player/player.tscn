@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cq85jqa4txlfn"]
+
+[ext_resource type="Script" uid="uid://dy78pco4ja3wy" path="res://scenes/player/player.gd" id="1_8afob"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0lmhy"]
+size = Vector2(66, 67)
+
+[sub_resource type="Gradient" id="Gradient_x7p2l"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_2ihpd"]
+gradient = SubResource("Gradient_x7p2l")
+
+[node name="Player" type="CharacterBody2D" unique_id=792091095]
+script = ExtResource("1_8afob")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=389910064]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_0lmhy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=129716545]
+texture = SubResource("GradientTexture2D_2ihpd")
