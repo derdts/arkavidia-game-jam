@@ -19,3 +19,5 @@ shape = SubResource("RectangleShape2D_0lmhy")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=129716545]
 texture = SubResource("GradientTexture2D_2ihpd")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=4911673]
