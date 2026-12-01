@@ -13,8 +13,14 @@ config_version=5
 config/name="bax_to_basix"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
+[autoload]
+
+FeatureManager="*uid://bsckflnlg6dkj"
+
 [display]
 
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
