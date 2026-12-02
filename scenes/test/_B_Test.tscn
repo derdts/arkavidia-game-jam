@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://c8ak6tk8bybnn" path="res://scenes/objects/PopupAd.tscn" id="2_i07r1"]
 [ext_resource type="PackedScene" uid="uid://s2ydbxcfwjci" path="res://scenes/objects/TutorialNPC.tscn" id="3_5qqyx"]
 [ext_resource type="PackedScene" uid="uid://cx3dq7y4620yc" path="res://scenes/objects/AdOverlay.tscn" id="4_xsw6i"]
+[ext_resource type="PackedScene" uid="uid://cq85jqa4txlfn" path="res://scenes/player/player.tscn" id="5_i07r1"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ks785"]
 size = Vector2(1280, 80)
@@ -30,3 +31,6 @@ position = Vector2(550, 610)
 position = Vector2(250, 300)
 
 [node name="AdOverlay" parent="." unique_id=396813155 instance=ExtResource("4_xsw6i")]
+
+[node name="Player" parent="." unique_id=792091095 instance=ExtResource("5_i07r1")]
+position = Vector2(150, 361)
