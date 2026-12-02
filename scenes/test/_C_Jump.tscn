@@ -1,24 +1,173 @@
 [gd_scene format=3 uid="uid://c5jhab5knchks"]
 
 [ext_resource type="PackedScene" uid="uid://cq85jqa4txlfn" path="res://scenes/player/player.tscn" id="1_oaclv"]
+[ext_resource type="PackedScene" uid="uid://cn58te2mlc4hj" path="res://scenes/objects/Block.tscn" id="1_tnoi6"]
+[ext_resource type="Script" uid="uid://wsii1xvd3ct5" path="res://scenes/objects/Hazard.gd" id="2_0u7tp"]
+[ext_resource type="PackedScene" uid="uid://cm6gfo4mlgmwk" path="res://scenes/objects/Spike.tscn" id="3_482mh"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tnoi6"]
-size = Vector2(1280, 80)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ks785"]
+size = Vector2(4200, 100)
 
 [node name="CJump" type="Node2D" unique_id=1478917064]
 
+[node name="Blocks" type="Node2D" parent="." unique_id=1742463395]
+
+[node name="LantaiAwal" parent="Blocks" unique_id=425034730 instance=ExtResource("1_tnoi6")]
+position = Vector2(0, 640)
+size = Vector2(1152, 80)
+
+[node name="Kolom1" parent="Blocks" unique_id=2136295928 instance=ExtResource("1_tnoi6")]
+position = Vector2(320, 608)
+size = Vector2(32, 32)
+
+[node name="Kolom2" parent="Blocks" unique_id=1483831161 instance=ExtResource("1_tnoi6")]
+position = Vector2(480, 576)
+size = Vector2(32, 64)
+
+[node name="Kolom3" parent="Blocks" unique_id=1826246111 instance=ExtResource("1_tnoi6")]
+position = Vector2(640, 554)
+size = Vector2(32, 96)
+
+[node name="Kolom4" parent="Blocks" unique_id=384027727 instance=ExtResource("1_tnoi6")]
+position = Vector2(800, 512)
+size = Vector2(32, 128)
+
+[node name="Kolom5" parent="Blocks" unique_id=758997459 instance=ExtResource("1_tnoi6")]
+position = Vector2(960, 480)
+size = Vector2(32, 160)
+
+[node name="Lantai1" parent="Blocks" unique_id=1360231807 instance=ExtResource("1_tnoi6")]
+position = Vector2(1152, 640)
+size = Vector2(256, 80)
+
+[node name="Lantai2" parent="Blocks" unique_id=1676543330 instance=ExtResource("1_tnoi6")]
+position = Vector2(1472, 640)
+size = Vector2(256, 80)
+
+[node name="Lantai3" parent="Blocks" unique_id=813641044 instance=ExtResource("1_tnoi6")]
+position = Vector2(1824, 640)
+size = Vector2(256, 80)
+
+[node name="Lantai4" parent="Blocks" unique_id=1336104790 instance=ExtResource("1_tnoi6")]
+position = Vector2(2208, 640)
+size = Vector2(256, 80)
+
+[node name="Lantai5" parent="Blocks" unique_id=447129006 instance=ExtResource("1_tnoi6")]
+position = Vector2(2624, 640)
+size = Vector2(256, 80)
+
+[node name="Lantai6" parent="Blocks" unique_id=1024841486 instance=ExtResource("1_tnoi6")]
+position = Vector2(3072, 640)
+size = Vector2(256, 80)
+
+[node name="Lantai7" parent="Blocks" unique_id=2093235631 instance=ExtResource("1_tnoi6")]
+position = Vector2(3552, 640)
+size = Vector2(256, 80)
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=1664962488]
+
+[node name="Start" type="Marker2D" parent="SpawnPoints" unique_id=1339379686 groups=["spawn_point"]]
+position = Vector2(96, 600)
+
+[node name="Gap1" type="Marker2D" parent="SpawnPoints" unique_id=410206066 groups=["spawn_point"]]
+position = Vector2(1184, 600)
+
+[node name="Gap2" type="Marker2D" parent="SpawnPoints" unique_id=1405775236 groups=["spawn_point"]]
+position = Vector2(2240, 600)
+
+[node name="Hazards" type="Node2D" parent="." unique_id=1849406937]
+
+[node name="KillZone" type="Area2D" parent="Hazards" unique_id=180601884]
+position = Vector2(1920, 860)
+collision_layer = 0
+script = ExtResource("2_0u7tp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazards/KillZone" unique_id=1521632971]
+shape = SubResource("RectangleShape2D_ks785")
+
+[node name="Spike" parent="Hazards" unique_id=1584366076 instance=ExtResource("3_482mh")]
+position = Vector2(192, 608)
+
+[node name="Labels" type="Node2D" parent="." unique_id=151382963]
+
+[node name="Label" type="Label" parent="Labels" unique_id=298926522]
+offset_left = 320.0
+offset_top = 568.0
+offset_right = 360.0
+offset_bottom = 591.0
+text = "1"
+
+[node name="Label2" type="Label" parent="Labels" unique_id=2010583056]
+offset_left = 480.0
+offset_top = 536.0
+offset_right = 520.0
+offset_bottom = 559.0
+text = "2"
+
+[node name="Label3" type="Label" parent="Labels" unique_id=1794091874]
+offset_left = 640.0
+offset_top = 504.0
+offset_right = 680.0
+offset_bottom = 527.0
+text = "3"
+
+[node name="Label4" type="Label" parent="Labels" unique_id=417271990]
+offset_left = 800.0
+offset_top = 472.0
+offset_right = 840.0
+offset_bottom = 495.0
+text = "4"
+
+[node name="Label5" type="Label" parent="Labels" unique_id=2097464249]
+offset_left = 960.0
+offset_top = 440.0
+offset_right = 1000.0
+offset_bottom = 463.0
+text = "5"
+
+[node name="Label6" type="Label" parent="Labels" unique_id=803517823]
+offset_left = 1408.0
+offset_top = 560.0
+offset_right = 1448.0
+offset_bottom = 583.0
+text = "2"
+
+[node name="Label7" type="Label" parent="Labels" unique_id=750244792]
+offset_left = 1728.0
+offset_top = 560.0
+offset_right = 1768.0
+offset_bottom = 583.0
+text = "3"
+
+[node name="Label8" type="Label" parent="Labels" unique_id=663426895]
+offset_left = 2080.0
+offset_top = 560.0
+offset_right = 2120.0
+offset_bottom = 583.0
+text = "4"
+
+[node name="Label9" type="Label" parent="Labels" unique_id=1226415585]
+offset_left = 2464.0
+offset_top = 560.0
+offset_right = 2504.0
+offset_bottom = 583.0
+text = "5"
+
+[node name="Label10" type="Label" parent="Labels" unique_id=1152794540]
+offset_left = 2880.0
+offset_top = 560.0
+offset_right = 2920.0
+offset_bottom = 583.0
+text = "6"
+
+[node name="Label11" type="Label" parent="Labels" unique_id=179147810]
+offset_left = 3328.0
+offset_top = 560.0
+offset_right = 3368.0
+offset_bottom = 583.0
+text = "7"
+
 [node name="Player" parent="." unique_id=792091095 instance=ExtResource("1_oaclv")]
-position = Vector2(1, 27)
+position = Vector2(96, 600)
 
-[node name="Floor" type="StaticBody2D" parent="." unique_id=1227807010 groups=["platform"]]
-position = Vector2(576, 104)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=1204670973]
-shape = SubResource("RectangleShape2D_tnoi6")
-
-[node name="ColorRect" type="ColorRect" parent="Floor" unique_id=2079518753]
-offset_left = -640.0
-offset_top = -40.0
-offset_right = 640.0
-offset_bottom = 40.0
-metadata/_edit_use_anchors_ = true
+[editable path="Player"]

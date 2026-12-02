@@ -1,7 +1,16 @@
 [gd_scene format=3 uid="uid://d1nlnh8pe3yl3"]
 
+[ext_resource type="PackedScene" uid="uid://cn58te2mlc4hj" path="res://scenes/objects/Block.tscn" id="1_o0lxe"]
+
 [node name="Level1Ads" type="Node2D" unique_id=43121436]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=408771656]
-offset_right = 3840.0
-offset_bottom = 720.0
+[node name="Block" parent="." unique_id=425034730 instance=ExtResource("1_o0lxe")]
+size = Vector2(256, 64)
+
+[node name="Block2" parent="." unique_id=399330210 instance=ExtResource("1_o0lxe")]
+position = Vector2(128, -96)
+size = Vector2(256, 64)
+
+[node name="Block3" parent="." unique_id=2050909755 instance=ExtResource("1_o0lxe")]
+position = Vector2(288, 0)
+size = Vector2(256, 64)
