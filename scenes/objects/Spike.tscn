@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cm6gfo4mlgmwk"]
+
+[ext_resource type="Script" uid="uid://wsii1xvd3ct5" path="res://scenes/objects/Hazard.gd" id="1_5mrdi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hop5j"]
+size = Vector2(24, 16)
+
+[node name="Spike" type="Area2D" unique_id=1584366076]
+collision_layer = 0
+script = ExtResource("1_5mrdi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=45239691]
+position = Vector2(16, 24)
+shape = SubResource("RectangleShape2D_hop5j")
+
+[node name="Visual" type="Polygon2D" parent="." unique_id=361195892]
+color = Color(1, 0, 0, 1)
+polygon = PackedVector2Array(0, 32, 16, 10, 32, 32)

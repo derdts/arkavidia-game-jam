@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://d1nlnh8pe3yl3"]
+
+[node name="Level1Ads" type="Node2D" unique_id=43121436]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=408771656]
+offset_right = 3840.0
+offset_bottom = 720.0
