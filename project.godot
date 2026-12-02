@@ -10,17 +10,19 @@ config_version=5
 
 [application]
 
-<<<<<<< Updated upstream
 config/name="bax_to_basix"
 run/main_scene="uid://dxiejr5javpeb"
-=======
-config/name="game-jam"
-run/main_scene="uid://b5saferchdgno"
->>>>>>> Stashed changes
 config/features=PackedStringArray("4.7", "Forward Plus")
+<<<<<<<Updatedupstreamconfig/name="bax_to_basix"
+
+[autoload]
+
+FeatureManager="*uid://bsckflnlg6dkj"
 
 [display]
 
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
