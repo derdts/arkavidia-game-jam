@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://s2ydbxcfwjci" path="res://scenes/objects/TutorialNPC.tscn" id="3_5qqyx"]
 [ext_resource type="PackedScene" uid="uid://cx3dq7y4620yc" path="res://scenes/objects/AdOverlay.tscn" id="4_xsw6i"]
 [ext_resource type="PackedScene" uid="uid://cq85jqa4txlfn" path="res://scenes/player/player.tscn" id="5_i07r1"]
+[ext_resource type="PackedScene" uid="uid://b053kjo10yol8" path="res://scenes/objects/FeatureCore.tscn" id="6_5qqyx"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ks785"]
 size = Vector2(1280, 80)
@@ -34,3 +35,7 @@ position = Vector2(250, 300)
 
 [node name="Player" parent="." unique_id=792091095 instance=ExtResource("5_i07r1")]
 position = Vector2(150, 361)
+
+[node name="FeatureCore" parent="." unique_id=1730735054 instance=ExtResource("6_5qqyx")]
+position = Vector2(745, 583)
+label_text = "AD SERVER"

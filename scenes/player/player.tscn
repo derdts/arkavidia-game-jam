@@ -10,7 +10,7 @@ size = Vector2(66, 67)
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_2ihpd"]
 gradient = SubResource("Gradient_x7p2l")
 
-[node name="Player" type="CharacterBody2D" unique_id=792091095]
+[node name="Player" type="CharacterBody2D" unique_id=792091095 groups=["player"]]
 script = ExtResource("1_8afob")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=389910064]
