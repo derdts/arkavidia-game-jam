@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://djdjuqthbg3qu" path="res://assets/sprites/player.png" id="2_dovo2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0lmhy"]
-size = Vector2(32, 32)
+size = Vector2(16, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dovo2"]
 atlas = ExtResource("2_dovo2")
@@ -70,4 +70,4 @@ shape = SubResource("RectangleShape2D_0lmhy")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=142968170]
 sprite_frames = SubResource("SpriteFrames_a87as")
-frame_progress = 0.13416728
+frame_progress = 0.819884
