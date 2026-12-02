@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://rscxlji4aart"]
+
+[ext_resource type="Script" uid="uid://cvliah5icbcjf" path="res://scenes/objects/TrapZone.gd" id="1_irlpq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ks785"]
+size = Vector2(96, 32)
+
+[node name="TrapZone" type="Area2D" unique_id=918821996]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_irlpq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1284184083]
+shape = SubResource("RectangleShape2D_ks785")
+
+[node name="Visual" type="ColorRect" parent="." unique_id=1027873143]
+offset_left = -48.0
+offset_top = -16.0
+offset_right = 48.0
+offset_bottom = 16.0
+color = Color(0.33333334, 0.08627451, 0.36862746, 1)
+
+[node name="Label" type="Label" parent="." unique_id=618005111]
+offset_left = -48.0
+offset_top = -16.0
+offset_right = 48.0
+offset_bottom = 16.0
+text = "Trap"
+horizontal_alignment = 1
+vertical_alignment = 1

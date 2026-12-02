@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://l3qul55iamy8"]
+
+[ext_resource type="Script" uid="uid://i5hhomui7npc" path="res://scenes/objects/AdServer.gd" id="1_wm207"]
+[ext_resource type="PackedScene" uid="uid://c8ak6tk8bybnn" path="res://scenes/objects/PopupAd.tscn" id="2_5jcvd"]
+[ext_resource type="PackedScene" uid="uid://b053kjo10yol8" path="res://scenes/objects/FeatureCore.tscn" id="2_qbo30"]
+
+[node name="AdServer" type="Node2D" unique_id=1694435209]
+script = ExtResource("1_wm207")
+popup_scene = ExtResource("2_5jcvd")
+
+[node name="Core" parent="." unique_id=1730735054 instance=ExtResource("2_qbo30")]
+label_text = "AD SERVER"
+body_color = Color(1, 0.64705884, 0, 1)
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1646485683]
+wait_time = 2.0

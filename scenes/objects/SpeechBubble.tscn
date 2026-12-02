@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dn25kwwfwxwcu"]
+
+[ext_resource type="Script" uid="uid://ywxqi4i2eirw" path="res://scenes/objects/SpeechBubble.gd" id="1_m53ac"]
+
+[node name="SpeechBubble" type="Node2D" unique_id=648211276]
+z_index = 10
+script = ExtResource("1_m53ac")
+
+[node name="Bg" type="ColorRect" parent="." unique_id=1865122785]
+offset_left = -110.0
+offset_top = -48.0
+offset_right = 110.0
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="." unique_id=921450673]
+offset_left = -110.0
+offset_top = -48.0
+offset_right = 102.0
+offset_bottom = -4.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
