@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://mr6q1dchyycd"]
+
+[ext_resource type="Script" uid="uid://cnxwol0nxc8en" path="res://scenes/test/A_Test.gd" id="1_i1oxp"]
+[ext_resource type="PackedScene" uid="uid://cq85jqa4txlfn" path="res://scenes/player/player.tscn" id="2_rhb22"]
+[ext_resource type="PackedScene" uid="uid://b053kjo10yol8" path="res://scenes/objects/FeatureCore.tscn" id="3_rhb22"]
+[ext_resource type="PackedScene" uid="uid://doo1jrbno80c0" path="res://scenes/objects/LootBoxMachine.tscn" id="4_itlxi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_itlxi"]
+size = Vector2(1280, 80)
+
+[node name="ATest" type="Node2D" unique_id=287696322]
+script = ExtResource("1_i1oxp")
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=733652353]
+position = Vector2(640, 680)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=1278018821]
+shape = SubResource("RectangleShape2D_itlxi")
+
+[node name="ColorRect" type="ColorRect" parent="Floor" unique_id=840001688]
+offset_left = -640.0
+offset_top = -40.0
+offset_right = 640.0
+offset_bottom = 40.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Player" parent="." unique_id=792091095 instance=ExtResource("2_rhb22")]
+position = Vector2(225, 485)
+
+[node name="FeatureCore" parent="." unique_id=1730735054 instance=ExtResource("3_rhb22")]
+position = Vector2(683, 607)
+
+[node name="LootBoxMachine" parent="." unique_id=1366246012 instance=ExtResource("4_itlxi")]
+position = Vector2(1116, 590)
