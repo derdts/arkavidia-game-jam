@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://s2ydbxcfwjci"]
+
+[ext_resource type="Script" uid="uid://bj1by5nq3kdbm" path="res://scenes/objects/TutorialNPC.gd" id="1_6dpy3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ks785"]
+size = Vector2(28, 32)
+
+[node name="TutorialNpc" type="CharacterBody2D" unique_id=660341521 groups=["tutorial_npc"]]
+collision_layer = 0
+script = ExtResource("1_6dpy3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1404804868]
+shape = SubResource("RectangleShape2D_ks785")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2132217737]
+offset_left = -14.0
+offset_top = -16.0
+offset_right = 14.0
+offset_bottom = 16.0
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="." unique_id=636473089]
+offset_left = -24.0
+offset_top = -40.0
+offset_right = 24.0
+offset_bottom = -22.0
+theme_override_font_sizes/font_size = 12
+text = "Tuto"
+horizontal_alignment = 1
+vertical_alignment = 1
