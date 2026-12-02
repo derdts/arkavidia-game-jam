@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://d1nlnh8pe3yl3"]
+
+[ext_resource type="Script" uid="uid://kphmhwq3xqfy" path="res://scenes/levels/Level1_Ads.gd" id="1_nt3ma"]
+[ext_resource type="PackedScene" uid="uid://cn58te2mlc4hj" path="res://scenes/objects/Block.tscn" id="1_o0lxe"]
+[ext_resource type="PackedScene" uid="uid://cm6gfo4mlgmwk" path="res://scenes/objects/Spike.tscn" id="3_xhjyc"]
+[ext_resource type="Script" uid="uid://wsii1xvd3ct5" path="res://scenes/objects/Hazard.gd" id="4_jqjku"]
+[ext_resource type="PackedScene" uid="uid://c8ak6tk8bybnn" path="res://scenes/objects/PopupAd.tscn" id="5_ubydw"]
+[ext_resource type="PackedScene" uid="uid://l3qul55iamy8" path="res://scenes/objects/AdServer.tscn" id="6_3std8"]
+[ext_resource type="PackedScene" uid="uid://cx3dq7y4620yc" path="res://scenes/objects/AdOverlay.tscn" id="7_50vqt"]
+[ext_resource type="PackedScene" uid="uid://cq85jqa4txlfn" path="res://scenes/player/player.tscn" id="8_33yjw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ks785"]
+size = Vector2(4200, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1y717"]
+size = Vector2(64, 96)
+
+[node name="Level1Ads" type="Node2D" unique_id=1601504533]
+script = ExtResource("1_nt3ma")
+
+[node name="Background" type="ColorRect" parent="." unique_id=960703033]
+offset_right = 3840.0
+offset_bottom = 720.0
+mouse_filter = 2
+color = Color(0.5294118, 0.80784315, 0.98039216, 1)
+
+[node name="Blocks" type="Node2D" parent="." unique_id=1339692358]
+
+[node name="LantaiA" parent="Blocks" unique_id=425034730 instance=ExtResource("1_o0lxe")]
+position = Vector2(0, 640)
+size = Vector2(1536, 80)
+
+[node name="Tembok" parent="Blocks" unique_id=557254075 instance=ExtResource("1_o0lxe")]
+position = Vector2(1280, 512)
+size = Vector2(32, 128)
+
+[node name="LantaiB" parent="Blocks" unique_id=2212840 instance=ExtResource("1_o0lxe")]
+position = Vector2(1760, 640)
+size = Vector2(2080, 80)
+
+[node name="Tebing" parent="Blocks" unique_id=1745188925 instance=ExtResource("1_o0lxe")]
+position = Vector2(3136, 416)
+size = Vector2(448, 32)
+
+[node name="DindingKiri" parent="Blocks" unique_id=202208724 instance=ExtResource("1_o0lxe")]
+position = Vector2(-32, 0)
+size = Vector2(32, 720)
+
+[node name="DindingKanan" parent="Blocks" unique_id=809751351 instance=ExtResource("1_o0lxe")]
+position = Vector2(3840, 0)
+size = Vector2(32, 720)
+
+[node name="Hazards" type="Node2D" parent="." unique_id=666938971]
+
+[node name="Spike" parent="Hazards" unique_id=1584366076 instance=ExtResource("3_xhjyc")]
+position = Vector2(960, 608)
+
+[node name="Spike2" parent="Hazards" unique_id=143982578 instance=ExtResource("3_xhjyc")]
+position = Vector2(992, 608)
+
+[node name="Spike3" parent="Hazards" unique_id=1073636100 instance=ExtResource("3_xhjyc")]
+position = Vector2(2112, 608)
+
+[node name="Spike4" parent="Hazards" unique_id=2133741148 instance=ExtResource("3_xhjyc")]
+position = Vector2(2144, 608)
+
+[node name="Spike5" parent="Hazards" unique_id=1503839101 instance=ExtResource("3_xhjyc")]
+position = Vector2(2176, 608)
+
+[node name="Spike6" parent="Hazards" unique_id=1086660929 instance=ExtResource("3_xhjyc")]
+position = Vector2(2784, 608)
+
+[node name="Spike7" parent="Hazards" unique_id=381540957 instance=ExtResource("3_xhjyc")]
+position = Vector2(2816, 608)
+
+[node name="Spike8" parent="Hazards" unique_id=1104711341 instance=ExtResource("3_xhjyc")]
+position = Vector2(2848, 608)
+
+[node name="Spike9" parent="Hazards" unique_id=844461021 instance=ExtResource("3_xhjyc")]
+position = Vector2(2880, 608)
+
+[node name="KillZone" type="Area2D" parent="Hazards" unique_id=347855222]
+position = Vector2(1920, 860)
+collision_layer = 0
+script = ExtResource("4_jqjku")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazards/KillZone" unique_id=117979524]
+shape = SubResource("RectangleShape2D_ks785")
+
+[node name="Ads" type="Node2D" parent="." unique_id=977650875]
+
+[node name="PopupAd" parent="Ads" unique_id=85633558 instance=ExtResource("5_ubydw")]
+position = Vector2(1216, 608)
+
+[node name="PopupAd2" parent="Ads" unique_id=907620793 instance=ExtResource("5_ubydw")]
+position = Vector2(1616, 608)
+
+[node name="PopupAd3" parent="Ads" unique_id=1583021329 instance=ExtResource("5_ubydw")]
+position = Vector2(1728, 608)
+
+[node name="PopupAd4" parent="Ads" unique_id=2022616612 instance=ExtResource("5_ubydw")]
+position = Vector2(2704, 608)
+
+[node name="PopupAd5" parent="Ads" unique_id=1835653252 instance=ExtResource("5_ubydw")]
+position = Vector2(2864, 544)
+
+[node name="PopupAd6" parent="Ads" unique_id=1646724367 instance=ExtResource("5_ubydw")]
+position = Vector2(3024, 480)
+
+[node name="AdServer" parent="." unique_id=1694435209 instance=ExtResource("6_3std8")]
+position = Vector2(3360, 384)
+
+[node name="SpawnPoints" type="Node2D" parent="." unique_id=1347794038]
+
+[node name="Start" type="Marker2D" parent="SpawnPoints" unique_id=1928216464 groups=["spawn_point"]]
+position = Vector2(96, 600)
+
+[node name="Zona2" type="Marker2D" parent="SpawnPoints" unique_id=835952982 groups=["spawn_point"]]
+position = Vector2(1824, 600)
+
+[node name="Zona3" type="Marker2D" parent="SpawnPoints" unique_id=1044699545 groups=["spawn_point"]]
+position = Vector2(2560, 600)
+
+[node name="Exit" type="Area2D" parent="." unique_id=679820990]
+position = Vector2(3744, 592)
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit" unique_id=419289229]
+shape = SubResource("RectangleShape2D_1y717")
+
+[node name="Visual" type="ColorRect" parent="Exit" unique_id=2024658225]
+offset_left = -32.0
+offset_top = -48.0
+offset_right = 32.0
+offset_bottom = 48.0
+color = Color(0, 0.5019608, 0, 1)
+
+[node name="Label" type="Label" parent="Exit" unique_id=1608615595]
+offset_left = -32.0
+offset_top = -48.0
+offset_right = 32.0
+offset_bottom = 48.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "KELUAR"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AdOverlay" parent="." unique_id=396813155 instance=ExtResource("7_50vqt")]
+
+[node name="Player" parent="." unique_id=792091095 instance=ExtResource("8_33yjw")]
+position = Vector2(96, 600)
+
+[node name="Camera2D" parent="Player" index="2" unique_id=4911673]
+limit_left = 0
+limit_top = 0
+limit_right = 3840
+limit_bottom = 720
+limit_smoothed = true
+
+[editable path="Player"]
