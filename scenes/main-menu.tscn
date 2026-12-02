@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://dnrda7h30v5t4"]
+
+[node name="MainMenu" type="Node2D" unique_id=1778376004]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=952492480]
+
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=53879508]
+offset_left = 448.0
+offset_top = 384.0
+offset_right = 832.0
+offset_bottom = 448.0
+text = "Start"
+
+[node name="Button2" type="Button" parent="CanvasLayer" unique_id=579964338]
+offset_left = 448.0
+offset_top = 448.0
+offset_right = 832.0
+offset_bottom = 512.0
+text = "Settings"
+
+[node name="Button4" type="Button" parent="CanvasLayer" unique_id=1545202993]
+offset_left = 448.0
+offset_top = 512.0
+offset_right = 832.0
+offset_bottom = 576.0
+text = "Credits"
+
+[node name="Button3" type="Button" parent="CanvasLayer" unique_id=1705425547]
+offset_left = 448.0
+offset_top = 576.0
+offset_right = 832.0
+offset_bottom = 640.0
+text = "Exit"
