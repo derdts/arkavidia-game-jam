@@ -1,4 +1,5 @@
 extends CharacterBody2D
+class_name Player
 
 @export var speed := 220.0
 @export var acceleration := 2000.0
@@ -8,6 +9,9 @@ extends CharacterBody2D
 @onready var sprite: AnimatedSprite2D = $Sprite2D
 
 var spawnpoint: Vector2 = Vector2.ZERO
+var respawntime: float = 0
+
+signal died
 
 func _ready() -> void:
 	spawnpoint = position
@@ -24,7 +28,9 @@ func _physics_process(delta: float) -> void:
 	
 	move_and_slide()
 
-func _process(_delta: float) -> void:
+func _process(delta: float) -> void:
+	if respawntime > 0.0: respawntime = maxf(respawntime - delta, 0.0)
+	sprite.visible = respawntime >= 0.5 or fmod(respawntime, 0.1) < 0.05
 	if abs(velocity.x) > 0: sprite.flip_h = velocity.x < 0
 	if not is_on_floor():
 		sprite.play("jump")
@@ -34,3 +40,11 @@ func _process(_delta: float) -> void:
 		return
 	else:
 		sprite.play("default")
+
+func die() -> void:
+	if respawntime > 0: return
+	respawntime = 1.0
+	died.emit()
+	await get_tree().create_timer(0.5).timeout
+	position = spawnpoint
+	velocity = Vector2.ZERO
