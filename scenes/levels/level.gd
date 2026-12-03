@@ -16,9 +16,10 @@ func _ready() -> void:
 	player.died.connect(func():
 		shakevalue = 16
 		
-		if player.deathcount == 5:
+		if player.deathcount == 3:
 			var coords := range(DOOR_LVL1.get_area()).map(func(i: int) -> Vector2i:
-				return DOOR_LVL1.position + Vector2i(i % DOOR_LVL1.size.x, i / DOOR_LVL1.size.x)
+				@warning_ignore("integer_division")
+				return DOOR_LVL1.position + Vector2i(i % DOOR_LVL1.size.x, int(i / DOOR_LVL1.size.x))
 			)
 
 			for pos in coords:
