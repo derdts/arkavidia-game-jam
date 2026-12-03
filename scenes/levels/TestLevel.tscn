@@ -5,7 +5,7 @@
 [ext_resource type="TileSet" uid="uid://t1bp10ibweab" path="res://resources/tileseta.tres" id="2_w20ko"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_a87as"]
-size = Vector2(288, 128)
+size = Vector2(288, 64)
 
 [node name="TestLevel" type="Node2D" unique_id=680537935]
 script = ExtResource("1_3wv3p")
@@ -27,7 +27,7 @@ position = Vector2(640, 296)
 [node name="deatharea" type="Area2D" parent="." unique_id=205271596]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="deatharea" unique_id=1395580508]
-position = Vector2(624, 704)
+position = Vector2(624, 736)
 shape = SubResource("RectangleShape2D_a87as")
 
 [connection signal="body_entered" from="deatharea" to="." method="diezone"]

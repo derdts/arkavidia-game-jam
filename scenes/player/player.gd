@@ -10,6 +10,7 @@ class_name Player
 
 var spawnpoint: Vector2 = Vector2.ZERO
 var respawntime: float = 0
+var deathcount: int = 0
 
 signal died
 
@@ -48,3 +49,4 @@ func die() -> void:
 	await get_tree().create_timer(0.5).timeout
 	position = spawnpoint
 	velocity = Vector2.ZERO
+	deathcount += 1
