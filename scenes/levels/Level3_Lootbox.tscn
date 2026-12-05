@@ -1,0 +1,149 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/levels/LevelBase.gd" id="1_base"]
+[ext_resource type="PackedScene" uid="uid://cn58te2mlc4hj" path="res://scenes/objects/Block.tscn" id="2_block"]
+[ext_resource type="PackedScene" uid="uid://cm6gfo4mlgmwk" path="res://scenes/objects/Spike.tscn" id="3_spike"]
+[ext_resource type="Script" path="res://scenes/objects/Hazard.gd" id="4_hazard"]
+[ext_resource type="PackedScene" uid="uid://doo1jrbno80c0" path="res://scenes/objects/LootBoxMachine.tscn" id="5_lootbox"]
+[ext_resource type="PackedScene" uid="uid://b053kjo10yol8" path="res://scenes/objects/FeatureCore.tscn" id="6_core"]
+[ext_resource type="PackedScene" uid="uid://cq85jqa4txlfn" path="res://scenes/player/player.tscn" id="7_player"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kill"]
+size = Vector2(3400, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_exit"]
+size = Vector2(64, 96)
+
+[node name="Level3_Lootbox" type="Node2D"]
+script = ExtResource("1_base")
+required_feature = "lootbox"
+
+[node name="Background" type="ColorRect" parent="."]
+offset_right = 3200.0
+offset_bottom = 720.0
+mouse_filter = 2
+color = Color(0.1, 0.18, 0.14, 1)
+
+[node name="Blocks" type="Node2D" parent="."]
+
+[node name="Lantai" parent="Blocks" instance=ExtResource("2_block")]
+position = Vector2(0, 640)
+size = Vector2(3200, 80)
+
+[node name="TembokKiri" parent="Blocks" instance=ExtResource("2_block")]
+position = Vector2(-32, 0)
+size = Vector2(32, 720)
+
+[node name="TembokKanan" parent="Blocks" instance=ExtResource("2_block")]
+position = Vector2(3200, 0)
+size = Vector2(32, 720)
+
+[node name="Menara" parent="Blocks" instance=ExtResource("2_block")]
+position = Vector2(1500, 512)
+size = Vector2(192, 128)
+
+[node name="Hazards" type="Node2D" parent="."]
+
+[node name="Spike1" parent="Hazards" instance=ExtResource("3_spike")]
+position = Vector2(2000, 608)
+
+[node name="Spike2" parent="Hazards" instance=ExtResource("3_spike")]
+position = Vector2(2032, 608)
+
+[node name="Spike3" parent="Hazards" instance=ExtResource("3_spike")]
+position = Vector2(2300, 608)
+
+[node name="Spike4" parent="Hazards" instance=ExtResource("3_spike")]
+position = Vector2(2332, 608)
+
+[node name="Spike5" parent="Hazards" instance=ExtResource("3_spike")]
+position = Vector2(2600, 608)
+
+[node name="Spike6" parent="Hazards" instance=ExtResource("3_spike")]
+position = Vector2(2632, 608)
+
+[node name="KillZone" type="Area2D" parent="Hazards"]
+position = Vector2(1600, 860)
+collision_layer = 0
+script = ExtResource("4_hazard")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazards/KillZone"]
+shape = SubResource("RectangleShape2D_kill")
+
+[node name="Dekorasi" type="Node2D" parent="."]
+
+[node name="HintStart" type="Label" parent="Dekorasi"]
+offset_left = 60.0
+offset_top = 520.0
+offset_right = 280.0
+offset_bottom = 546.0
+text = "Coba peruntunganmu ->"
+
+[node name="HintTower" type="Label" parent="Dekorasi"]
+offset_left = 1380.0
+offset_top = 440.0
+offset_right = 1580.0
+offset_bottom = 466.0
+text = "Menara terlalu tinggi?"
+
+[node name="LootBoxMachine" parent="." instance=ExtResource("5_lootbox")]
+position = Vector2(800, 592)
+
+[node name="GachaCore" parent="." instance=ExtResource("6_core")]
+position = Vector2(1628, 480)
+feature_name = "lootbox"
+hits_required = 3
+label_text = "GACHA"
+body_color = Color(0.95, 0.7, 0.1, 1)
+
+[node name="SpawnPoints" type="Node2D" parent="."]
+
+[node name="Spawn1" type="Marker2D" parent="SpawnPoints" groups=["spawn_point"]]
+position = Vector2(96, 600)
+
+[node name="Spawn2" type="Marker2D" parent="SpawnPoints" groups=["spawn_point"]]
+position = Vector2(1250, 600)
+
+[node name="Spawn3" type="Marker2D" parent="SpawnPoints" groups=["spawn_point"]]
+position = Vector2(1750, 600)
+
+[node name="Spawn4" type="Marker2D" parent="SpawnPoints" groups=["spawn_point"]]
+position = Vector2(2150, 600)
+
+[node name="Spawn5" type="Marker2D" parent="SpawnPoints" groups=["spawn_point"]]
+position = Vector2(2450, 600)
+
+[node name="Exit" type="Area2D" parent="."]
+position = Vector2(3100, 592)
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit"]
+shape = SubResource("RectangleShape2D_exit")
+
+[node name="Visual" type="ColorRect" parent="Exit"]
+offset_left = -32.0
+offset_top = -48.0
+offset_right = 32.0
+offset_bottom = 48.0
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="Exit"]
+offset_left = -60.0
+offset_top = -80.0
+offset_right = 60.0
+offset_bottom = -56.0
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Player" parent="." instance=ExtResource("7_player")]
+position = Vector2(96, 600)
+
+[node name="Camera2D" parent="Player" index="2"]
+limit_left = 0
+limit_top = 0
+limit_right = 3200
+limit_bottom = 720
+limit_smoothed = true
+
+[editable path="Player"]
