@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cq85jqa4txlfn" path="res://scenes/player/player.tscn" id="2_rhb22"]
 [ext_resource type="PackedScene" uid="uid://b053kjo10yol8" path="res://scenes/objects/FeatureCore.tscn" id="3_rhb22"]
 [ext_resource type="PackedScene" uid="uid://doo1jrbno80c0" path="res://scenes/objects/LootBoxMachine.tscn" id="4_itlxi"]
+[ext_resource type="PackedScene" uid="uid://cn58te2mlc4hj" path="res://scenes/objects/Block.tscn" id="5_88nfs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_itlxi"]
 size = Vector2(1280, 80)
@@ -12,7 +13,7 @@ size = Vector2(1280, 80)
 script = ExtResource("1_i1oxp")
 
 [node name="Floor" type="StaticBody2D" parent="." unique_id=733652353]
-position = Vector2(640, 680)
+position = Vector2(640, 640)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=1278018821]
 shape = SubResource("RectangleShape2D_itlxi")
@@ -28,7 +29,14 @@ metadata/_edit_use_anchors_ = true
 position = Vector2(225, 485)
 
 [node name="FeatureCore" parent="." unique_id=1730735054 instance=ExtResource("3_rhb22")]
-position = Vector2(683, 607)
+position = Vector2(1045, 434)
+feature_name = "lootbox"
+hits_required = 3
+label_text = "GACHA"
 
 [node name="LootBoxMachine" parent="." unique_id=1366246012 instance=ExtResource("4_itlxi")]
-position = Vector2(1116, 590)
+position = Vector2(414, 496)
+
+[node name="Block" parent="." unique_id=425034730 instance=ExtResource("5_88nfs")]
+position = Vector2(996, 470)
+size = Vector2(96, 128)
