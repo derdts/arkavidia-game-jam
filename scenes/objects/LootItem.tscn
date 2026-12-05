@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bpsfohwtioe0r"]
+
+[ext_resource type="Script" uid="uid://ccd24igm8e0pl" path="res://scenes/objects/LootItem.gd" id="1_8cu28"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ks785"]
+size = Vector2(32, 32)
+
+[node name="LootItem" type="Area2D" unique_id=1306191501]
+collision_layer = 0
+script = ExtResource("1_8cu28")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=170765246]
+shape = SubResource("RectangleShape2D_ks785")
+
+[node name="Visual" type="ColorRect" parent="." unique_id=1917159546]
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+
+[node name="Label" type="Label" parent="." unique_id=681289654]
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 12
+text = "SP"
+horizontal_alignment = 1
+vertical_alignment = 1
