@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://m48ovnsvhugg"]
+
+[ext_resource type="Script" uid="uid://bba0yfcmtbrln" path="res://scenes/ui/TitleScreen.gd" id="1_title"]
+
+[node name="TitleScreen" type="Control" unique_id=1964265022]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_title")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1778167328]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.08, 0.1, 0.18, 1)
+
+[node name="PageJudul" type="CenterContainer" parent="." unique_id=1059202693]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Box" type="VBoxContainer" parent="PageJudul" unique_id=586757991]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="JudulLabel" type="Label" parent="PageJudul/Box" unique_id=348738755]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "BAX TO BASIX"
+horizontal_alignment = 1
+
+[node name="SubLabel" type="Label" parent="PageJudul/Box" unique_id=1353545973]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Edisi Deluxe Ultimate Premium™"
+horizontal_alignment = 1
+
+[node name="MulaiButton" type="Button" parent="PageJudul/Box" unique_id=1217765780]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 56)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "MULAI"
+
+[node name="PageEula" type="CenterContainer" parent="." unique_id=1889043333]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="PageEula" unique_id=1063600826]
+layout_mode = 2
+
+[node name="Box" type="VBoxContainer" parent="PageEula/Panel" unique_id=641543982]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="EulaJudul" type="Label" parent="PageEula/Panel/Box" unique_id=1308661571]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Perjanjian Lisensi Pengguna Akhir (EULA)"
+horizontal_alignment = 1
+
+[node name="Scroll" type="ScrollContainer" parent="PageEula/Panel/Box" unique_id=752757413]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(740, 300)
+layout_mode = 2
+horizontal_scroll_mode = 0
+
+[node name="EulaText" type="Label" parent="PageEula/Panel/Box/Scroll" unique_id=1755575615]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(720, 0)
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="SetujuCheck" type="CheckBox" parent="PageEula/Panel/Box" unique_id=1548464321]
+unique_name_in_owner = true
+layout_mode = 2
+disabled = true
+text = "Saya telah membaca dan menyetujui semuanya"
+
+[node name="CatatanLabel" type="Label" parent="PageEula/Panel/Box" unique_id=959212944]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "Gulir sampai bawah untuk menyetujui."
+horizontal_alignment = 1
+
+[node name="Tombol" type="HBoxContainer" parent="PageEula/Panel/Box" unique_id=165356940]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="TolakButton" type="Button" parent="PageEula/Panel/Box/Tombol" unique_id=607685272]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 2
+text = "Saya Tidak Setuju"
+
+[node name="LanjutButton" type="Button" parent="PageEula/Panel/Box/Tombol" unique_id=899010424]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 48)
+layout_mode = 2
+disabled = true
+text = "Lanjut"
+
+[node name="PageLogin" type="CenterContainer" parent="." unique_id=1733661905]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="PanelContainer" parent="PageLogin" unique_id=1049182246]
+layout_mode = 2
+
+[node name="Box" type="VBoxContainer" parent="PageLogin/Panel" unique_id=1053075036]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="LoginJudul" type="Label" parent="PageLogin/Panel/Box" unique_id=186069615]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Masuk ke Akun BaxBasix"
+horizontal_alignment = 1
+
+[node name="UserEdit" type="LineEdit" parent="PageLogin/Panel/Box" unique_id=1120846075]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Email atau username"
+
+[node name="PassEdit" type="LineEdit" parent="PageLogin/Panel/Box" unique_id=172869117]
+unique_name_in_owner = true
+layout_mode = 2
+placeholder_text = "Password"
+secret = true
+
+[node name="StatusLabel" type="Label" parent="PageLogin/Panel/Box" unique_id=962456069]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(420, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="MasukButton" type="Button" parent="PageLogin/Panel/Box" unique_id=440139755]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "Masuk"
